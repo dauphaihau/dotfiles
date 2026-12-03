@@ -199,6 +199,7 @@ run_icon() {
         hermes)   apply_hermes_icon ;;
         steam)   apply_icon "/Applications/Steam.app"                   "$SCRIPT_DIR/../custom-icons-app/steam.icns" ;;
         tern)    apply_icon "/Applications/Tern.app"                      "$SCRIPT_DIR/../custom-icons-app/telegram-dark.icns" ;;
+        rex)    apply_icon "/Applications/Rex.app"                      "$SCRIPT_DIR/../custom-icons-app/herdr-black.icns" ;;
         warp)    apply_warp_icon ;;
         *)        echo "Unknown app: $1. Available: zalo whatsapp firefox wallper sigmaos chatgpt zed safari webstorm cursor notion hermes steam tern warp" ;;
     esac
