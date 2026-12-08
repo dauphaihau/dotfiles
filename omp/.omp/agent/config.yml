@@ -53,8 +53,6 @@ statusLine:
 retry:
   waitForUsageReset: true
   fallbackChains:
-    opencode-go/kimi-k2.7-code:
-      - openai-codex/gpt-6-luna:off
     opencode-go/deepseek-v4.1-flash:
       - openai-codex/gpt-6-luna:off
   usageAwareFallback: true
